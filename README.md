@@ -1,5 +1,7 @@
 # GuardStream
 
+**▶ Live demo in your browser:** https://yakov-ashgar27.github.io/demo/guardstream/ (the same dashboard and detection engine, ported to TypeScript and running on simulated traffic in the tab; see [`browser-demo/`](browser-demo/)).
+
 **Real-time financial fraud & anomaly detection.** A streaming pipeline that scores every card transaction in a few milliseconds with a hybrid engine (deterministic rules over Redis sliding windows + an Isolation Forest model), persists the verdict to PostgreSQL, and pushes it live to a SOC analyst dashboard.
 
 [![CI](https://github.com/yakov-ashgar27/guardstream/actions/workflows/ci.yml/badge.svg)](https://github.com/yakov-ashgar27/guardstream/actions/workflows/ci.yml)
