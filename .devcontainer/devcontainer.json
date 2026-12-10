@@ -1,0 +1,14 @@
+{
+  "name": "GuardStream",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "hostRequirements": { "cpus": 2, "memory": "4gb" },
+  "postStartCommand": "bash .devcontainer/start.sh",
+  "forwardPorts": [3000, 8000],
+  "portsAttributes": {
+    "3000": { "label": "GuardStream dashboard", "onAutoForward": "openBrowser" },
+    "8000": { "label": "API (OpenAPI at /docs)", "onAutoForward": "silent" }
+  }
+}

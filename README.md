@@ -26,6 +26,11 @@
 
 ## Quick start
 
+**Try it in the browser, nothing to install:** [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/yakov-ashgar27/guardstream?quickstart=1)  
+The whole stack builds and starts by itself (first time: about 3-5 minutes), and the dashboard opens in a new tab. Then press **Trigger fraud burst** in the dashboard.
+
+**Or run it on your own machine:**
+
 ```bash
 git clone https://github.com/yakov-ashgar27/guardstream.git
 cd guardstream
